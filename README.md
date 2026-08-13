@@ -1,80 +1,105 @@
-# PX4 Simulation Software Test Assessment
+# PX4 SITL + Gazebo — Practical Test Assessment
 
-Welcome! This repository serves as the practical evaluation for candidate software testing on **PX4 SITL with Gazebo**. 
+<p align="center">
+  <img src="https://img.shields.io/badge/PX4-SITL-blue?style=flat-square" alt="PX4 SITL"/>
+  <img src="https://img.shields.io/badge/Simulator-Gazebo-orange?style=flat-square" alt="Gazebo"/>
+  <img src="https://img.shields.io/badge/Status-Open%20for%20Submissions-brightgreen?style=flat-square" alt="Status"/>
+  <img src="https://img.shields.io/github/issues-pr/the-robotronics-club/nidar-software-test?style=flat-square" alt="Open PRs"/>
+</p>
 
-Your goal is to execute a basic software flight test in simulation, document your steps, and submit a video demonstrating your successful test run.
-
----
-
-## Task Overview
-
-You need to set up a PX4 Software-In-The-Loop (SITL) simulation with Gazebo, perform a basic automated flight test (e.g., Takeoff $
-ightarrow$ Hover $
-ightarrow$ Land or Offboard mode sequence), and record your screen.
-
-### Candidate Requirements:
-1. **DO NOT** commit directly to the `main` branch.
-2. Create a **new branch** named `candidate/<your-github-username>`.
-3. Add a single file to your branch named `INSTRUCTIONS.md` containing:
-   * The exact terminal commands you ran to set up and execute the test.
-   * A link to a **demo video** (Google Drive, YouTube, Loom, etc.) showing the simulation in action.
-4. Open a **Pull Request (PR)** against the `main` branch once finished.
+<p align="center">
+  A practical evaluation repo for candidates testing autonomous flight software in simulation.
+</p>
 
 ---
 
-## Required Submission Structure
+## Table of Contents
 
-Your branch submission should look like this:
+- [Overview](#overview)
+- [Quick Start](#quick-start)
+- [Requirements](#candidate-requirements)
+- [Submission Structure](#expected-branch-structure)
+- [Evaluation Criteria](#evaluation-criteria)
+- [FAQ](#faq)
+
+---
+
+## Overview
+
+This repo is the hands-on portion of our software testing evaluation. You'll spin up **PX4 SITL** paired with **Gazebo**, run a basic automated flight sequence, and submit proof of a working test run via pull request.
+
+---
+
+## Quick Start
+
+```bash
+# 1. Fork & clone this repo
+git clone https://github.com/the-robotronics-club/nidar-software-test
+cd nidar-software-test
+
+# 2. Create your candidate branch
+git checkout -b candidate/<your-github-username>
+
+# 3. Set up PX4 + Gazebo (see ASSESSMENT.md for full instructions)
+# 4. Run your flight test
+# 5. Add INSTRUCTIONS.md and open a PR
+```
+
+---
+
+## Candidate Requirements
+
+<details>
+<summary><strong>Click to expand full requirements</strong></summary>
+
+1. Do **not** commit directly to `main`.
+2. Create a branch: `candidate/<your-github-username>`.
+3. Add `INSTRUCTIONS.md` with setup commands + demo video link.
+4. Open a PR into `main`.
+5. Leave `README.md` and other existing files untouched.
+
+</details>
+
+---
+
+## Expected Branch Structure
 
 ```text
 .
 ├── README.md
-└── INSTRUCTIONS.md   <-- Add this file in your branch
-```
-
----
-
-## Format for `INSTRUCTIONS.md`
-
-Your `INSTRUCTIONS.md` file must follow this format:
-
-```markdown
-# Candidate Test Submission
-
-**Candidate Name:** Your Name  
-**Demo Video Link:** [Click here to watch the demo video](https://youtu.be/8UNI8khIg1E)
-
----
-
-## Setup & Execution Commands
-
-### 1. Environment Setup
-```bash
-# Add commands used to set up PX4 / Gazebo environment
-```
-
-### 2. Simulation Launch
-```bash
-# Add command used to launch SITL simulation
-```
-
-### 3. Flight Test Execution
-```bash
-# Add commands or script execution used for testing (e.g. commander takeoff / MAVSDK script)
-```
-
----
-
-## Test Results
-Briefly summarize the outcome of your test run (e.g., "Drone successfully took off to 2.5m, hovered for 10 seconds, and landed automatically").
+└── INSTRUCTIONS.md   ← added in your branch
 ```
 
 ---
 
 ## Evaluation Criteria
 
-* **Clarity & Reproducibility:** Instructions should be easy to follow and run without missing dependencies.
-* **Video Verification:** Clear video evidence of PX4 and Gazebo running together and executing the flight commands.
-* **Git Hygiene:** Clean branch naming and pull request submission without modifying `README.md`.
+| Criteria | Weight | What we look for |
+|---|:---:|---|
+| Reproducibility | High | Commands run cleanly, no missing steps |
+| Video Verification | High | PX4 + Gazebo visibly running and executing the test |
+| Git Hygiene | Medium | Correct branch name, focused PR, no stray edits |
+| Clarity | Medium | Well-organized, easy to follow instructions |
 
-Good luck!
+---
+
+## FAQ
+
+<details>
+<summary><strong>Which flight modes are acceptable?</strong></summary>
+Takeoff → Hover → Land, or an Offboard mode sequence, are both fine.
+</details>
+
+<details>
+<summary><strong>Where should I host my demo video?</strong></summary>
+Any public link works — Google Drive, YouTube (unlisted is fine), or Loom.
+</details>
+
+<details>
+<summary><strong>Can I use MAVSDK, ROS 2, or the QGroundControl shell?</strong></summary>
+Yes — use whichever toolchain you're comfortable with, as long as it's documented in <code>INSTRUCTIONS.md</code>.
+</details>
+
+---
+
+<p align="center">Good luck, and happy flying.</p>
