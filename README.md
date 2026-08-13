@@ -14,8 +14,8 @@
 ---
 
 ## Table of Contents
-
 - [Overview](#overview)
+- [Demo](#demo)
 - [Quick Start](#quick-start)
 - [Requirements](#candidate-requirements)
 - [Submission Structure](#expected-branch-structure)
@@ -25,13 +25,22 @@
 ---
 
 ## Overview
-
 This repo is the hands-on portion of our software testing evaluation. You'll spin up **PX4 SITL** paired with **Gazebo**, run a basic automated flight sequence, and submit proof of a working test run via pull request.
 
 ---
 
-## Quick Start
+## Demo
+Here's a reference run showing PX4 SITL + Gazebo executing a full takeoff → hover → land sequence, as an example of what your submission video should demonstrate:
 
+[![PX4 SITL + Gazebo Demo](https://img.youtube.com/vi/8UNI8khIg1E/0.jpg)](https://youtu.be/8UNI8khIg1E)
+
+▶ **[Watch on YouTube](https://youtu.be/8UNI8khIg1E)**
+
+Your own submission video should follow the same idea — both the Gazebo simulation and flight controller output visibly running and executing the test.
+
+---
+
+## Quick Start
 ```bash
 # 1. Fork & clone this repo
 git clone https://github.com/the-robotronics-club/nidar-software-test
@@ -48,7 +57,6 @@ git checkout -b candidate/<your-github-username>
 ---
 
 ## Candidate Requirements
-
 <details>
 <summary><strong>Click to expand full requirements</strong></summary>
 
@@ -63,7 +71,6 @@ git checkout -b candidate/<your-github-username>
 ---
 
 ## Expected Branch Structure
-
 ```text
 .
 ├── README.md
@@ -73,7 +80,6 @@ git checkout -b candidate/<your-github-username>
 ---
 
 ## Evaluation Criteria
-
 | Criteria | Weight | What we look for |
 |---|:---:|---|
 | Reproducibility | High | Commands run cleanly, no missing steps |
@@ -84,7 +90,6 @@ git checkout -b candidate/<your-github-username>
 ---
 
 ## FAQ
-
 <details>
 <summary><strong>Which flight modes are acceptable?</strong></summary>
 Takeoff → Hover → Land, or an Offboard mode sequence, are both fine.
