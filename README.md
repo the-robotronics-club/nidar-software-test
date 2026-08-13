@@ -42,7 +42,7 @@ Your `INSTRUCTIONS.md` file must follow this format:
 # Candidate Test Submission
 
 **Candidate Name:** Your Name  
-**Demo Video Link:** [Click here to watch the demo video](https://your-video-link.com)
+**Demo Video Link:** [Click here to watch the demo video](https://youtu.be/8UNI8khIg1E)
 
 ---
 
