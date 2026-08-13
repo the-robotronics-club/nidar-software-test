@@ -1,14 +1,28 @@
-# PX4 SITL + Gazebo — Practical Test Assessment
+<h1 align="center">PX4 SITL + Gazebo — Practical Test Assessment</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PX4-SITL-blue?style=flat-square" alt="PX4 SITL"/>
-  <img src="https://img.shields.io/badge/Simulator-Gazebo-orange?style=flat-square" alt="Gazebo"/>
-  <img src="https://img.shields.io/badge/Status-Open%20for%20Submissions-brightgreen?style=flat-square" alt="Status"/>
-  <img src="https://img.shields.io/github/issues-pr/the-robotronics-club/nidar-software-test?style=flat-square" alt="Open PRs"/>
+  <img src="https://img.shields.io/badge/PX4-SITL-blue?style=for-the-badge&logo=airplayvideo&logoColor=white" alt="PX4 SITL"/>
+  <img src="https://img.shields.io/badge/Simulator-Gazebo-orange?style=for-the-badge&logo=gazebo&logoColor=white" alt="Gazebo"/>
+  <img src="https://img.shields.io/badge/Status-Open%20for%20Submissions-brightgreen?style=for-the-badge" alt="Status"/>
 </p>
 
 <p align="center">
-  A practical evaluation repo for candidates testing autonomous flight software in simulation.
+  <img src="https://img.shields.io/github/issues-pr/the-robotronics-club/nidar-software-test?style=flat-square&color=informational" alt="Open PRs"/>
+  <img src="https://img.shields.io/github/last-commit/the-robotronics-club/nidar-software-test?style=flat-square" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/contributors/the-robotronics-club/nidar-software-test?style=flat-square" alt="Contributors"/>
+  <img src="https://img.shields.io/github/stars/the-robotronics-club/nidar-software-test?style=flat-square" alt="Stars"/>
+</p>
+
+<p align="center">
+ A practical evaluation repo for candidates testing autonomous flight software in simulation.<br/>
+  <sub>Fork it. Fly it. Prove it.</sub>
+</p>
+
+<p align="center">
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick%20Start-blue?style=flat-square"/></a>
+  <a href="#demo"><img src="https://img.shields.io/badge/Watch%20Demo-red?style=flat-square"/></a>
+  <a href="#candidate-requirements"><img src="https://img.shields.io/badge/Requirements-yellow?style=flat-square"/></a>
+  <a href="#faq"><img src="https://img.shields.io/badge/FAQ-lightgrey?style=flat-square"/></a>
 </p>
 
 ---
@@ -27,16 +41,41 @@
 ## Overview
 This repo is the hands-on portion of our software testing evaluation. You'll spin up **PX4 SITL** paired with **Gazebo**, run a basic automated flight sequence, and submit proof of a working test run via pull request.
 
+**Toolchain candidates typically use:**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"/>
+  <img src="https://img.shields.io/badge/MAVSDK-00599C?style=flat-square" alt="MAVSDK"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/QGroundControl-4285F4?style=flat-square" alt="QGroundControl"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+</p>
+
+> **New here?** Jump to [Quick Start](#quick-start) to get flying in minutes, or watch the [demo](#demo) first to see what a passing run looks like.
+
 ---
 
 ## Demo
-Here's a reference run showing PX4 SITL + Gazebo executing a full takeoff → hover → land sequence, as an example of what your submission video should demonstrate:
 
-[![PX4 SITL + Gazebo Demo](https://img.youtube.com/vi/8UNI8khIg1E/0.jpg)](https://youtu.be/8UNI8khIg1E)
+<p align="center">
+  <a href="https://youtu.be/8UNI8khIg1E">
+    <img src="https://img.youtube.com/vi/8UNI8khIg1E/maxresdefault.jpg" width="640" alt="PX4 SITL + Gazebo Demo"/>
+  </a>
+</p>
 
-▶ **[Watch on YouTube](https://youtu.be/8UNI8khIg1E)**
+<p align="center">
+  <a href="https://youtu.be/8UNI8khIg1E"><img src="https://img.shields.io/badge/Watch%20on%20YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube"/></a>
+</p>
 
-Your own submission video should follow the same idea — both the Gazebo simulation and flight controller output visibly running and executing the test.
+Reference run of PX4 SITL + Gazebo executing a full **Takeoff → Hover → Land** sequence — exactly the kind of proof your own submission video should capture.
+
+| What to show | Why it matters |
+|---|---|
+| Gazebo viewport, visibly simulating | Confirms the sim is actually running, not just the console |
+| Flight controller / telemetry output | Confirms PX4 is receiving and executing commands |
+| Full sequence start to finish | No cuts — reviewers should see it end-to-end |
+
+> Your video doesn't need to match this one's toolchain — MAVSDK, ROS 2, or QGC scripting are all fine, as noted in the [FAQ](#faq).
 
 ---
 
@@ -57,14 +96,14 @@ git checkout -b candidate/<your-github-username>
 ---
 
 ## Candidate Requirements
-<details>
-<summary><strong>Click to expand full requirements</strong></summary>
+<details open>
+<summary><strong>Click to expand/collapse full requirements</strong></summary>
 
-1. Do **not** commit directly to `main`.
-2. Create a branch: `candidate/<your-github-username>`.
-3. Add `INSTRUCTIONS.md` with setup commands + demo video link.
-4. Open a PR into `main`.
-5. Leave `README.md` and other existing files untouched.
+- [ ] Do **not** commit directly to `main`
+- [ ] Create a branch: `candidate/<your-github-username>`
+- [ ] Add `INSTRUCTIONS.md` with setup commands + demo video link
+- [ ] Open a PR into `main`
+- [ ] Leave `README.md` and other existing files untouched
 
 </details>
 
@@ -107,4 +146,12 @@ Yes — use whichever toolchain you're comfortable with, as long as it's documen
 
 ---
 
-<p align="center">Good luck, and happy flying.</p>
+<p align="center">
+  <strong>Good luck, and happy flying.</strong><br/>
+  <sub>Questions? Open an issue — we're happy to help.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/the-robotronics-club/nidar-software-test/fork"><img src="https://img.shields.io/badge/Fork%20this%20repo-blueviolet?style=flat-square"/></a>
+  <a href="https://github.com/the-robotronics-club/nidar-software-test/issues"><img src="https://img.shields.io/badge/Ask%20a%20question-teal?style=flat-square"/></a>
+</p>
