@@ -58,8 +58,8 @@ This repo is the hands-on portion of our software testing evaluation. You'll spi
 ## Demo
 
 <p align="center">
-  <a href="https://youtu.be/8UNI8khIg1E">
-    <img src="https://img.youtube.com/vi/8UNI8khIg1E/maxresdefault.jpg" width="640" alt="PX4 SITL + Gazebo Demo"/>
+  <a href="https://youtu.be/llQ6FosUVVo">
+    <img src="https://img.youtube.com/vi/llQ6FosUVVo/maxresdefault.jpg" width="640" alt="PX4 SITL + Gazebo Demo"/>
   </a>
 </p>
 
