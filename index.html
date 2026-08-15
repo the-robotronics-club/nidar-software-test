@@ -192,6 +192,112 @@
       font-size: 0.82rem;
       background: rgba(154, 154, 154, 0.06);
     }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1.5rem 0.75rem;
+      }
+
+      .container {
+        padding: 1.5rem 1rem;
+        border-radius: 12px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .intro {
+        font-size: 0.9rem;
+        padding: 0.8rem;
+      }
+
+      .subtitle {
+        font-size: 0.85rem;
+        margin-bottom: 1.25rem;
+      }
+
+      .order-note,
+      .inspire-note {
+        font-size: 0.8rem;
+        padding: 0.75rem;
+      }
+
+      .table-label {
+        font-size: 0.7rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .stack img {
+        height: 24px;
+      }
+
+      table {
+        display: block;
+        white-space: nowrap;
+      }
+
+      th, td {
+        padding: 0.6rem 0.5rem;
+        min-width: 120px;
+      }
+
+      th {
+        font-size: 0.7rem;
+      }
+
+      .username {
+        font-size: 0.85rem;
+      }
+
+      .note {
+        font-size: 0.85rem;
+        white-space: normal;
+      }
+
+      .demo-link,
+      .demo-pending {
+        padding: 0.35rem 0.6rem;
+        font-size: 0.75rem;
+      }
+
+      .footer {
+        font-size: 0.8rem;
+        padding-top: 1rem;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .container {
+        padding: 1rem 0.75rem;
+      }
+
+      h1 {
+        font-size: 1.3rem;
+      }
+
+      .stack {
+        gap: 0.4rem;
+      }
+
+      .stack img {
+        height: 20px;
+      }
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 0 -1rem;
+      padding: 0 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .table-wrapper {
+        margin: 0 -1rem;
+        padding: 0 1rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -225,6 +331,7 @@
       <img src="https://img.shields.io/badge/MAVSDK-MAVSDK-76b900?style=for-the-badge&logo=mavlink&logoColor=white" alt="MAVSDK"/>
     </div>
 
+    <div class="table-wrapper">
     <table>
       <thead>
         <tr>
@@ -272,6 +379,7 @@
         </tr>
       </tbody>
     </table>
+  </div>
 
     <div class="footer">
       Questions? Open an issue at
