@@ -76,7 +76,7 @@ Takeoff → Hover → Land
 
 The video demonstrates PX4 SITL running with Gazebo and the X500 performing the required takeoff, hover, and landing sequence.
 
-[YouTube demo video](PASTE_THE_YOUTUBE_LINK_HERE)
+[YouTube demo video]: https://www.youtube.com/watch?v=kezh52Ybcog
 
 ## 7. Reproduction Summary
 
