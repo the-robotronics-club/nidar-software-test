@@ -1,1 +1,282 @@
-Results
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIDAR Recruitment Results</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      background: #000000;
+      color: #c8c8c8;
+      line-height: 1.6;
+      padding: 3rem 1.25rem;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(118, 185, 0, 0.12), transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(118, 185, 0, 0.08), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(76, 120, 0, 0.1), transparent 45%);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(118, 185, 0, 0.35);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 0.25rem;
+      color: #76b900;
+    }
+
+    .subtitle {
+      color: #9a9a9a;
+      margin-bottom: 1.75rem;
+    }
+
+    .subtitle a {
+      color: #8fce1f;
+      text-decoration: none;
+    }
+
+    .subtitle a:hover { text-decoration: underline; }
+
+    .intro {
+      margin-bottom: 1.75rem;
+      padding: 0.9rem 1.1rem;
+      background: rgba(118, 185, 0, 0.08);
+      border-left: 4px solid #76b900;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .table-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #9a9a9a;
+      margin-bottom: 0.75rem;
+    }
+
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .stack img {
+      height: 28px;
+      border-radius: 6px;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.8rem 0.9rem;
+      border-bottom: 1px solid rgba(118, 185, 0, 0.15);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #9a9a9a;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .username {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .note {
+      color: #9a9a9a;
+      font-size: 0.92rem;
+    }
+
+    .placeholder { color: #76b900; }
+
+    .demo-link {
+      display: inline-block;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid rgba(118, 185, 0, 0.5);
+      color: #76b900;
+      font-size: 0.82rem;
+      text-decoration: none;
+      background: rgba(118, 185, 0, 0.08);
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .demo-link:hover {
+      background: #76b900;
+      color: #000000;
+    }
+
+    .footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(118, 185, 0, 0.15);
+      color: #9a9a9a;
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    .footer a {
+      color: #8fce1f;
+      text-decoration: none;
+    }
+
+    .footer a:hover { text-decoration: underline; }
+
+    .order-note {
+      margin: 1rem 0 1.5rem;
+      padding: 0.85rem 1rem;
+      background: rgba(118, 185, 0, 0.1);
+      border: 1px solid rgba(118, 185, 0, 0.3);
+      border-left: 4px solid #76b900;
+      border-radius: 8px;
+      color: #c8c8c8;
+      font-size: 0.88rem;
+    }
+
+    .order-note strong { color: #76b900; }
+
+    .inspire-note {
+      margin: 1rem 0 1.5rem;
+      padding: 0.85rem 1rem;
+      background: rgba(255, 193, 7, 0.12);
+      border: 1px solid rgba(255, 193, 7, 0.35);
+      border-left: 4px solid #ffc107;
+      border-radius: 8px;
+      color: #e8e4d8;
+      font-size: 0.88rem;
+    }
+
+    .inspire-note strong { color: #ffc107; }
+
+    .demo-pending {
+      display: inline-block;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid rgba(154, 154, 154, 0.4);
+      color: #9a9a9a;
+      font-size: 0.82rem;
+      background: rgba(154, 154, 154, 0.06);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>NIDAR Recruitment Results</h1>
+    <p class="subtitle">
+      Results of the software practical test &mdash; PX4 SITL + Gazebo &middot;
+      <a href="https://github.com/the-robotronics-club/nidar-software-test">the-robotronics-club/nidar-software-test</a>
+    </p>
+
+    <div class="intro">
+      Congratulations to everyone who made it through the NIDAR recruitment task.
+      The candidates below have been selected based on their simulation submissions &mdash;
+      reproducibility, a verifiable video, and clarity of instructions.
+      Well done to all who participated, and welcome to the NIDAR team!
+    </div>
+
+    <div class="order-note">
+      <strong>Note:</strong> Submissions are listed in order of submission time, except for Ishan Choudhary's entry which is placed first due to its exceptional quality and extended scope beyond the basic requirements.
+    </div>
+
+    <div class="inspire-note">
+      <strong>💡 Watch Ishan's demo</strong> — it goes beyond the prescribed takeoff/hover/land sequence with actual navigation between points. Use it as inspiration: push boundaries, do more than the minimum. Being extra doesn't hurt.
+    </div>
+
+    <div class="table-label">Software Stack Used in the Test</div>    <div class="stack">
+      <img src="https://img.shields.io/badge/PX4-SITL-76b900?style=for-the-badge&logo=px4&logoColor=white" alt="PX4 SITL"/>
+      <img src="https://img.shields.io/badge/Simulator-Gazebo-76b900?style=for-the-badge&logo=gazebo&logoColor=white" alt="Gazebo"/>
+      <img src="https://img.shields.io/badge/OS-Linux-76b900?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
+      <img src="https://img.shields.io/badge/WSL-Windows_Subsystem_for_Linux-76b900?style=for-the-badge&logo=windows&logoColor=white" alt="WSL"/>
+      <img src="https://img.shields.io/badge/MAVSDK-MAVSDK-76b900?style=for-the-badge&logo=mavlink&logoColor=white" alt="MAVSDK"/>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Candidate</th>
+          <th>Demo</th>
+          <th>Submission</th>
+        </tr>
+      </thead>
+      <tbody>
+  
+        <tr>
+          <td class="username"><a href="https://github.com/IshanChoudhary-EE" target="_blank" rel="noopener">Ishan Choudhary</a></td>
+          <td><a class="demo-link" href="https://drive.google.com/file/d/1jNjzLVlqngRDYE6AP0C6WaCTj8YPntl4/view" target="_blank" rel="noopener">Watch demo</a></td>
+          <td class="note"><span class="placeholder">Very Good Submission-infact the best one!Sirf is bande ne takeoff landing ka bahar jaake navigate bhi krwaya hain from one point to another....very good!---but I would recommend u to use Linux instead of Windows</span></td>
+        </tr>
+        <tr>
+          <td class="username"><a href="https://github.com/DEEPAKSINGLA-byte" target="_blank" rel="noopener">Deepak Singla</a></td>
+          <td><a class="demo-link" href="https://youtu.be/6unybF3XKtc" target="_blank" rel="noopener">Watch demo</a></td>
+          <td class="note"><span class="placeholder">Good and the first submission I have got! Thanku bhai for the quick response :)</span></td>
+        </tr>
+        <tr>
+          <td class="username"><a href="https://github.com/mdkausar9364-create" target="_blank" rel="noopener">Mohammad Kaushar Khan</a></td>
+          <td><a class="demo-link" href="https://drive.google.com/file/d/1-S_b2WQ2PVLMu74Qx3x86XFg9o_h_CYJ/view?usp=sharing" target="_blank" rel="noopener">Watch demo</a></td>
+          <td class="note"><span class="placeholder">Good submission! Although main recommend krunga Linux krlo instead of using Windows</span></td>
+        </tr>
+        <tr>
+          <td class="username"><a href="https://github.com/aarushsikarwar198-lab" target="_blank" rel="noopener">Aarush Sikarwar</a></td>
+          <td><a class="demo-link" href="https://drive.google.com/file/d/140UnBFFMHxS7N4-Au0p0GsGl0t0Z0jBP/view?usp=sharing" target="_blank" rel="noopener">Watch demo</a></td>
+          <td class="note"><span class="placeholder">bhery bhery good Sumbission:---but main recommend krunga Linux krlo instead of using Windows</span></td>
+        </tr>
+        <tr>
+          <td class="username"><a href="https://github.com/b25354-cloud" target="_blank" rel="noopener">Jenish Gandhi</a></td>
+          <td><a class="demo-link" href="https://youtu.be/K4UC0pjlYzg" target="_blank" rel="noopener">Watch demo</a></td>
+          <td class="note"><span class="placeholder">Hmm good---but aise last moment ke kaam krna avoid kro baby......:;</span></td>
+        </tr>
+        <tr>
+          <td class="username"><a href="https://github.com/toaar-CR7" target="_blank" rel="noopener">Aarush Jain</a></td>
+          <td><a class="demo-link" href="https://www.youtube.com/watch?v=kezh52Ybcog" target="_blank" rel="noopener">Watch demo</a></td>
+          <td class="note"><span class="placeholder">Although hogya shi se but gaali dena hain mujhe!!---Chutiye jaldi submit kiya kr---just 25 mins pehle kiya----this isnt acceptable bhai</span></td>
+        </tr>
+        <tr>
+          <td class="username"><a href="https://github.com/Kvr-leofelix" target="_blank" rel="noopener">Krishna Vaibhav Rastogi</a></td>
+          <td><span class="demo-pending">pending</span></td>
+          <td class="note"><span class="placeholder">Giving time for you--as maien gazebo pe tumhe dekha drone udane ko...</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="footer">
+      Questions? Open an issue at
+      <a href="https://github.com/the-robotronics-club/nidar-software-test/issues">the-robotronics-club/nidar-software-test</a>
+    </div>
+  </div>
+</body>
+</html>
